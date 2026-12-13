@@ -143,3 +143,7 @@ angle from that band.
   came out very bright and oversaturated, but it hasn't been seen since. Tune
   it with `LevelScene.exposure` and `saturation`.
 - **No real hinge yet.** The fold's feel hasn't been tried on a real iPhone Duo.
+
+---
+
+Made by [Hudson S](https://sites.google.com/myfsd.org/hudson)
